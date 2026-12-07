@@ -566,3 +566,10 @@ figure.prod-img { border-radius: 0; border-width: 0 0 2px; min-height: 0; }
 }
 .page-head h1, .hero-panel h1 { hyphens: auto; overflow-wrap: break-word; }
 .prod-actions .todo { font-size: 0.8125rem; font-weight: 600; }
+
+/* Hero-Flasche mit Platzhalter-Logo (Private Label, Lohnabfüllung) */
+.hero-bottle--logo { aspect-ratio: 380 / 1096; }
+.hero-bottle--logo .die-note { top: 54%; }
+.prod-img { aspect-ratio: 4 / 3; }
+.plant-img--render { background: #fff; display: grid; place-items: center; }
+.plant-img--render img { object-fit: contain; padding: 6%; }

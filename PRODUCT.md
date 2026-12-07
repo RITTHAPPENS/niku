@@ -23,7 +23,7 @@ NiKu Produktions GmbH (NiKu Chemie) entwickelt, mischt, füllt ab und verpackt R
 
 ## Positioning
 
-Kurze, unkomplizierte Wege und hohe, anpassbare Qualität: Muster kostenlos, Duft und Farbe frei wählbar, Rezepturen werden neu entwickelt oder angepasst, Umsetzung je nach Projekt in 6 bis 8 Wochen, Produktion zu 100 % in Deutschland (Veitsbronn bei Nürnberg).
+Kurze, unkomplizierte Wege und hohe, anpassbare Qualität: Muster kostenlos, Duft und Farbe frei wählbar, Rezepturen werden neu entwickelt oder angepasst, Umsetzung je nach Projekt in 4 bis 6 Wochen, Produktion zu 100 % in Deutschland (Veitsbronn bei Nürnberg).
 
 ## Operating Context
 
