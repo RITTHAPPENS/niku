@@ -33,4 +33,44 @@ Stand 08.12.2026. Diese Datei ist der Einstieg für jede Session, die die Seite 
 - Elementor > Einstellungen > Google Fonts ist deaktiviert (keine Anfragen an Google, DSGVO). Kit-Standardschriften Roboto/Roboto Slab werden daher nicht geladen.
 - Icons auf der Wartungsseite: Font Awesome (solid phone/envelope) statt Phosphor, da SVG-Uploads in WordPress gesperrt sind.
 - Logo: im Prototyp wird es auf der Wartungsseite durch Flex-Stretch verzerrt. In WordPress unverzerrt, Höhe 52 px Desktop und 40 px ab Tablet (wie Header).
-- Offen: WordPress-Website-Titel lautet "NIku Chemie" (Tippfehler), sollte "NiKu Chemie" heißen.
+- Website-Titel von "NIku Chemie" auf "NiKu Chemie" korrigiert (08.12.2026).
+
+### Schritt 2: komplette Website (08.12.2026)
+Alle Seiten aus dem Prototyp sind 1:1 als native Elementor-V4-Elemente gebaut (im Editor bearbeitbar). Abgleich per Screenshot gegen den Prototyp bei 1440, 1024, 768 und 390 px: gleiche Seitenhöhen, Unterschiede nur durch Bildskalierung und Animationszeitpunkt.
+
+Seiten (Vorlage "Elementor Vollbreite", Titel ausgeblendet):
+| Seite | ID | Pfad |
+|---|---|---|
+| Startseite (Front Page) | 269 | / |
+| Private Label | 323 | /private-label/ |
+| Lohnabfüllung und Lohnverpackung | 346 | /lohnabfuellung-lohnverpackung/ |
+| Produkte | 358 | /produkte/ |
+| Fahrzeugpflege Professionell | 371 | /produkte/fahrzeugpflege-professionell/ |
+| Fahrzeugpflege für den Handel | 387 | /produkte/fahrzeugpflege-handel/ |
+| Industriereiniger | 398 | /produkte/industriereiniger/ |
+| Über uns | 402 | /ueber-uns/ |
+| Karriere | 411 | /karriere/ |
+| Anfrage | 469 | /anfrage/ |
+| Impressum | 421 | /impressum/ |
+| Datenschutz | 428 | /datenschutz/ |
+
+Theme Builder: Header (ID 225, inkl. Skip-Link und Mega-Menü) und Footer (ID 226), beide seitenweit. Der Header-Wrapper ist sticky.
+
+So ist es aufgebaut:
+- Design: Das Prototyp-Stylesheet assets/css/site.css liegt umgeschrieben im Custom CSS des Kits (Elementor > Website-Einstellungen > Custom CSS, Kit-ID 6). Jede Regel hat das Präfix `body:not(.elementor-maintenance-mode) .elementor:not(#nk)`, damit sie die Elementor-Grundstile schlägt und die Wartungsseite nicht berührt. Änderungen am Design deshalb in site.css machen und neu übertragen, nicht einzeln in Elementor.
+- Klassen: Die Klassen aus dem Prototyp (z. B. hero, btn, faq) sind globale Klassen in Elementor. Ihr Inhalt ist nur ein Platzhalter (`--nk: 1;`), die Stile kommen aus dem Kit-CSS. Klassen nicht löschen oder umbenennen.
+- Tags, die Elementor V4 nicht kennt (ul, li, dl, strong, details usw.), sind als div/span mit einer Klasse `t-<tag>` gebaut (z. B. `t-li`). Das Kit-CSS behandelt sie wie die echten Tags.
+- Icons (Phosphor) sind CSS-Masken: Element mit Klasse `icon` plus `i-<name>`, z. B. `i-arrow-right`. Grund: SVG-Upload ist in WordPress gesperrt.
+- Verhalten (Mobilmenü, aktiver Menüpunkt, Füll-Animation der Tropfen, Produkte-Untermenü, FAQ auf- und zuklappen, Anfrageformular) als Custom Code "NiKu Verhalten" (ID 268, body end).
+- FAQ: aufklappbare Buttons statt details/summary, gleiche Optik und Funktion.
+- Bilder: Alt-Texte wie im Prototyp je Einbau gesetzt (Attribut am Bild), nicht in der Mediathek.
+- Hello-Theme-Stylesheet ist abgeschaltet (Theme-Einstellungen), es würde das Prototyp-CSS stören.
+
+Anfrageformular (/anfrage/): natives Elementor-Formular (e-form) mit Feldern wie im Prototyp. Aktionen: E-Mail an info@niku-chemie.de (Betreff "Neue Anfrage über niku-chemie.de", Antwort an die eingegebene E-Mail) und Speichern unter Elementor > Einsendungen. Spam-Schutz per Honeypot. Prüfung, Händleradresse und URL-Parameter (?typ=haendler, ?produkt=...) wie im Prototyp. Den Hinweis "Im Entwurf wird noch nichts verschickt" aus dem Prototyp gibt es in WordPress nicht mehr. Ein Versandtest (nur Speichern, ohne E-Mail) lief erfolgreich, die Testeinsendung liegt im Papierkorb. Ob die E-Mails ankommen, nach dem Livegang mit einer echten Anfrage prüfen. Hinweis: In den Einsendungen heißt das Feld für die Anfrageart "anfrageart", Elementor kennt für Radio-Gruppen keine Beschriftung.
+
+SEO:
+- JSON-LD aus dem Prototyp je Seite als Custom Code im head (IDs 506 bis 515, Bedingung jeweils die Seite). Bild- und Logo-URLs zeigen auf die Mediathek.
+- Canonical setzt WordPress selbst. Robots steht wegen "Suchmaschinen davon abhalten" auf noindex, das bleibt bis zum Livegang so.
+- Rank Math SEO ist installiert und aktiv, startet auf diesem Hosting aber nicht (keine Ausgabe im Seitenkopf, keine REST-Schnittstelle, auch nach Neuinstallation). Offen: einmal im WordPress-Backend Rank Math öffnen bzw. den Einrichtungsassistenten durchlaufen und prüfen, ob es dann startet. Danach Titles, Meta-Descriptions und OG-Daten je Seite exakt aus dem head des Prototyps übernehmen und in Rank Math das Schema-Modul abschalten (das JSON-LD kommt schon aus dem Custom Code, sonst doppelt).
+- Noch nicht gemacht: 301-Weiterleitungen und Zusatzdomains (Schritt 4).
+
