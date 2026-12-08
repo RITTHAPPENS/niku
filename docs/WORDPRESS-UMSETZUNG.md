@@ -72,7 +72,8 @@ SEO:
 - JSON-LD aus dem Prototyp je Seite als Custom Code im head (IDs 506 bis 515, Bedingung jeweils die Seite). Bild- und Logo-URLs zeigen auf die Mediathek.
 - Canonical setzt WordPress selbst. Robots steht wegen "Suchmaschinen davon abhalten" auf noindex, das bleibt bis zum Livegang so.
 - Rank Math SEO läuft (08.12.2026). Je Seite gesetzt: Title, Meta-Description, Canonical, Robots (Impressum und Datenschutz noindex, follow), OG-Titel, OG-Beschreibung und OG-Bild exakt aus dem head des Prototyps. Das Schema-Modul von Rank Math ist aus, das JSON-LD kommt aus dem Custom Code. Solange "Suchmaschinen davon abhalten" an ist, gibt Rank Math überall noindex aus und lässt den Canonical weg, das ist normal.
-- Noch in Rank Math einzustellen (Oberfläche): Website-Name "NiKu Chemie" (steht dort noch als "NIku Chemie", landet in og:site_name), Titel-Trennzeichen "|" statt Gedankenstrich (betrifft Seiten ohne eigenen Title, z. B. die Wartungsseite), Slack-Vorschau (Lesedauer/Verfasst von) abschalten.
+- In Rank Math eingestellt und geprüft (08.12.2026): Website-Name "NiKu Chemie" (og:site_name), Titel-Trennzeichen "|", Slack-Vorschau aus, Schema-Typ für Seiten "Keines". Alle 12 Seiten: Title, Description und og:site_name wie im Prototyp, keine Lesedauer-/Verfasst-von-Labels mehr.
+- Bekannte Abweichung: Die Wartungsseite (Vorlage 17) läuft nicht über Rank Math, ihr Title kommt aus dem WordPress-Kern: "Neue Website in Kürze – NiKu Chemie" mit Gedankenstrich. Ohne PHP-Filter (document_title_separator) nicht änderbar; entfällt mit dem Livegang, die Seite ist ohnehin noindex.
 - Abweichung: Rank Math setzt auf Unterseiten og:type "article", im Prototyp "website". Dafür gibt es keine Einstellung, für Google ohne Bedeutung.
 - Favicon: Variante A (U mit Pfeil auf Weiß) als WordPress-Website-Icon gesetzt (Mediathek ID 516). Dateien in assets/brand/favicon/.
 - Noch nicht gemacht: 301-Weiterleitungen und Zusatzdomains (Schritt 4).
