@@ -71,7 +71,9 @@ Anfrageformular (/anfrage/): natives Elementor-Formular (e-form) mit Feldern wie
 SEO:
 - JSON-LD aus dem Prototyp je Seite als Custom Code im head (IDs 506 bis 515, Bedingung jeweils die Seite). Bild- und Logo-URLs zeigen auf die Mediathek.
 - Canonical setzt WordPress selbst. Robots steht wegen "Suchmaschinen davon abhalten" auf noindex, das bleibt bis zum Livegang so.
-- Rank Math SEO ist installiert und aktiv, startet auf diesem Hosting aber nicht (keine Ausgabe im Seitenkopf, keine REST-Schnittstelle, auch nach Neuinstallation). Offen: einmal im WordPress-Backend Rank Math öffnen bzw. den Einrichtungsassistenten durchlaufen und prüfen, ob es dann startet. Danach Titles, Meta-Descriptions und OG-Daten je Seite exakt aus dem head des Prototyps übernehmen und in Rank Math das Schema-Modul abschalten (das JSON-LD kommt schon aus dem Custom Code, sonst doppelt).
+- Rank Math SEO läuft (08.12.2026). Je Seite gesetzt: Title, Meta-Description, Canonical, Robots (Impressum und Datenschutz noindex, follow), OG-Titel, OG-Beschreibung und OG-Bild exakt aus dem head des Prototyps. Das Schema-Modul von Rank Math ist aus, das JSON-LD kommt aus dem Custom Code. Solange "Suchmaschinen davon abhalten" an ist, gibt Rank Math überall noindex aus und lässt den Canonical weg, das ist normal.
+- Noch in Rank Math einzustellen (Oberfläche): Website-Name "NiKu Chemie" (steht dort noch als "NIku Chemie", landet in og:site_name), Titel-Trennzeichen "|" statt Gedankenstrich (betrifft Seiten ohne eigenen Title, z. B. die Wartungsseite), Slack-Vorschau (Lesedauer/Verfasst von) abschalten.
+- Abweichung: Rank Math setzt auf Unterseiten og:type "article", im Prototyp "website". Dafür gibt es keine Einstellung, für Google ohne Bedeutung.
 - Favicon: Variante A (U mit Pfeil auf Weiß) als WordPress-Website-Icon gesetzt (Mediathek ID 516). Dateien in assets/brand/favicon/.
 - Noch nicht gemacht: 301-Weiterleitungen und Zusatzdomains (Schritt 4).
 
