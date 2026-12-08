@@ -85,3 +85,52 @@ Datenschutzerklärung (08.12.2026): Text von eRecht24 (vom Kunden geliefert) unv
 Cookie-Banner CCM19 (08.12.2026): Skript als Custom Code "CCM19 Cookie-Banner" (ID 565, head, Priorität 1, ganze Website). Aussehen über assets/css/ccm19.css, wird ans Kit-CSS angehängt: Karte unten links (mobil unten über die Breite), Archivo, Pillen-Buttons wie auf der Website, "Alles ablehnen" gleich groß wie "Alles akzeptieren", Einstellungsfenster im gleichen Stil. Das Cookie-Symbol unten links ist ausgeblendet; stattdessen steht im Footer "Cookie-Einstellungen" (Link auf #CCM.openWidget, CCM19 öffnet damit den Banner). Farben und Texte des Banners selbst kommen aus dem CCM19-Konto; das CSS hier überschreibt nur das Aussehen.
 
 Weitere Änderungen 08.12.2026: Karriere nennt die Bewerbungsadresse info@niku-chemie.de im Text. Produktbild-Platzhalter auf "Fahrzeugpflege für den Handel" zeigen "Bild folgt" statt "Bild fehlt", ohne die interne Fotobeschreibung.
+
+## Checkliste nach Angebot AG0042 (angenommen, 2.200 € netto)
+
+Stand 08.12.2026. Vor dem Weiterarbeiten jeden Punkt auf der Live-Seite prüfen und abhaken. [x] = erledigt, [ ] = offen, [~] = teilweise.
+
+### Pos. 1 Screendesign
+- [x] Prototyp aller Seiten (dieses Repo), vom Kunden abgenommen
+
+### Pos. 2 Umsetzung WordPress
+- [ ] Wartungsseite aktiv (Elementor Wartungsmodus, 503)
+- [ ] Globale Farben, Fonts (Archivo lokal), Header, Footer
+- [ ] Startseite (private label reinigungsmittel, reinigungsmittel hersteller)
+- [ ] /private-label/
+- [ ] /lohnabfuellung-lohnverpackung/
+- [ ] /produkte/ (Einstieg in die drei Linien)
+- [ ] /produkte/fahrzeugpflege-professionell/ (11 Produkte)
+- [ ] /produkte/fahrzeugpflege-handel/ (5 bis 6 Produkte plus Händleranfrage)
+- [ ] /produkte/industriereiniger/ (4 Produkte)
+- [ ] /ueber-uns/
+- [ ] /karriere/ (inkl. JobPosting-Schema)
+- [ ] /anfrage/ mit Formular und Qualifizierungsfeldern (Anfrageart, Produkt, Menge, Gebinde), Vorbelegung per ?typ=&produkt=, Mailversand testen
+- [ ] 20 Produkte je mit Bild, Kurzbeschreibung, Gebinden, Datenblatt. Bis Kundenlieferung: Handel-Bilder "Bild folgt", Buttons "Datenblatt auf Anfrage"
+
+### Pos. 3 Rechtliche Grundlagen
+- [ ] Impressum über eRecht24-Generator (Projekt "NiKu Chemie") erstellen und einbinden
+- [x] Datenschutzerklärung in eRecht24 erstellt (Alfahosting, CCM19 mit AVV, Server-Logs, Kontaktformular, Anfrage per E-Mail/Telefon, Google Fonts lokal, Bewerberdaten)
+- [ ] Datenschutzerklärung auf /datenschutz/ einbinden (eRecht24-Sync oder HTML)
+- [x] Cookie-Banner in eRecht24/CCM19 konfiguriert (unten, Farben NiKu, nur essenzielle WordPress-Cookies)
+- [ ] CCM19-Script im <head> aller Seiten einbinden:
+      `<script src="https://cloud.ccm19.de/app.js?apiKey=9bf6c069b80f6b3ab65a0964614ef64aa02f408c17c1fdcc&domain=6b181f11c5f96d59be09cf13" referrerpolicy="origin"></script>`
+- [ ] Prüfen, dass keine externen Dienste ohne Einwilligung laden (keine Google Fonts extern, keine Maps, kein YouTube)
+- [ ] AV-Vertrag mit Alfahosting (macht Lukas), danach Datenschutzerklärung aktualisieren
+
+### Pos. 4 SEO Onpage
+- [ ] SEO-Plugin (Rank Math oder Yoast), Titles und Meta-Descriptions aus dem Prototyp übernehmen
+- [ ] H1/H2-Struktur wie im Prototyp (Hauptkeyword in H1, Produkt-H2 im exakten Suchbegriff)
+- [ ] Permalinks mit ue/oe/ae statt Umlauten, Struktur wie im Prototyp
+- [ ] 301-Weiterleitungen aus docs/301-weiterleitungen.md in .htaccess, alte URLs testen (löst doppelte Startseite und doppelte Produktseite auf)
+- [ ] Zusatzdomains per 301: autopflege-privatelabel.de, privatelabel-chemie.de, privatelabel-reinigungsmittel.de -> /private-label/, niku-gmbh.de, niku-chemicals.de -> /
+- [ ] Ladezeit und Mobile: Caching, Bilder WebP mit width/height, Lighthouse mobil prüfen
+- [ ] Strukturierte Daten: Organization/LocalBusiness plus Schemas aus dem Prototyp (ItemList, Product, FAQPage, BreadcrumbList, JobPosting)
+- [ ] Google Search Console verifizieren (DNS-TXT bei Alfahosting) und XML-Sitemap einreichen
+- [ ] Interne Verlinkung mit Keyword-Ankertexten zwischen Leistungs- und Kategorieseiten
+
+### Livegang
+- [ ] Einstellungen > Lesen: "Suchmaschinen davon abhalten" aus
+- [ ] Wartungsmodus aus
+- [ ] Formular, Weiterleitungen, Cookie-Banner, mobile Ansicht final testen
+- [ ] Kunde informieren, Abschlussrechnung (zweite 50 %)
