@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>NiKu Chemie | Neue Website in Kürze</title>
+  <meta name="description" content="NiKu Chemie stellt gerade auf die neue Website um. Sie erreichen uns wie gewohnt telefonisch und per E-Mail.">
+  <link rel="preload" href="../assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face {
+      font-family: "Archivo";
+      font-style: normal;
+      font-weight: 100 900;
+      font-stretch: 62% 125%;
+      font-display: swap;
+      src: url("../assets/fonts/archivo-variable.woff2") format("woff2");
+    }
+    :root {
+      --white: #ffffff;
+      --glanz: #EEF2F4;
+      --glanz-2: #DFE6EA;
+      --ink: #2E3133;
+      --ink-2: #545A5E;
+      --orange: #EC6E3E;
+      --orange-ink: #B84A24;
+      --on-orange: #1F2223;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      background: var(--glanz);
+      color: var(--ink);
+      font-family: "Archivo", system-ui, sans-serif;
+      font-size: 1.0625rem;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    ::selection { background: var(--orange); color: var(--on-orange); }
+    a { color: inherit; }
+    a:focus-visible { outline: 2px solid var(--orange-ink); outline-offset: 3px; border-radius: 6px; }
+
+    .page {
+      min-height: 100dvh;
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+      gap: clamp(16px, 2vw, 24px);
+      padding: clamp(16px, 2vw, 24px);
+    }
+
+    /* Linke Fläche: Text */
+    .panel {
+      display: flex;
+      flex-direction: column;
+      background: var(--white);
+      border-radius: 32px;
+      padding: clamp(28px, 4.5vw, 72px);
+    }
+    .logo { display: block; height: 34px; width: auto; }
+    .content { margin-block: auto; padding-block: clamp(48px, 8vh, 96px); max-width: 560px; }
+    .bar { width: 48px; height: 4px; border-radius: 999px; background: var(--orange); margin-bottom: 28px; }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.25rem, 1.4rem + 3.4vw, 4rem);
+      line-height: 1.02;
+      font-weight: 760;
+      font-stretch: 92%;
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+    }
+    .lead { margin: 24px 0 0; font-size: 1.1875rem; color: var(--ink-2); max-width: 46ch; }
+
+    .contact { list-style: none; margin: 40px 0 0; padding: 0; display: grid; gap: 12px; }
+    .contact a {
+      display: inline-flex; align-items: center; gap: 14px;
+      font-weight: 650; font-size: 1.125rem; text-decoration: none;
+    }
+    .contact .ic {
+      display: grid; place-items: center; width: 44px; height: 44px; flex: none;
+      border-radius: 50%; background: var(--glanz); color: var(--orange-ink);
+      transition: background-color 0.25s var(--ease), color 0.25s var(--ease);
+    }
+    .contact .ic svg { width: 22px; height: 22px; }
+    .contact a:hover .ic { background: var(--orange); color: var(--on-orange); }
+    .contact a:hover span:last-child { text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+
+    .legal { margin: 0; font-size: 0.8125rem; line-height: 1.6; color: var(--ink-2); }
+    .legal strong { color: var(--ink); font-weight: 650; }
+
+    /* Rechte Fläche: Produkte */
+    .visual {
+      position: relative;
+      display: grid; place-items: center;
+      border-radius: 32px;
+      background: var(--glanz-2);
+      overflow: hidden;
+      padding: clamp(32px, 5vw, 80px);
+    }
+    .visual img { width: min(100%, 640px); height: auto; filter: drop-shadow(0 30px 40px rgba(46, 49, 51, 0.18)); }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .content > * { animation: rise 0.9s var(--ease) both; }
+      .content > :nth-child(2) { animation-delay: 0.06s; }
+      .content > :nth-child(3) { animation-delay: 0.12s; }
+      .content > :nth-child(4) { animation-delay: 0.18s; }
+      .visual img { animation: rise 1.1s var(--ease) 0.15s both; }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    }
+
+    @media (max-width: 900px) {
+      .page { grid-template-columns: 1fr; }
+      .visual { order: -1; min-height: 0; padding: 32px 24px; }
+      .visual img { width: min(100%, 420px); }
+      .content { padding-block: 40px 48px; }
+      .logo { height: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <main class="panel">
+      <img class="logo" src="../assets/brand/niku-logo-dark.png" alt="NiKu Chemie" width="260" height="104">
+
+      <div class="content">
+        <div class="bar" aria-hidden="true"></div>
+        <h1>Unsere neue Website ist in Kürze für Sie da.</h1>
+        <p class="lead">Wir stellen gerade auf unsere neue Website um. Für Anfragen zu Private Label, Lohnabfüllung und unseren Produkten erreichen Sie uns wie gewohnt.</p>
+        <ul class="contact">
+          <li>
+            <a href="tel:+499118931800">
+              <span class="ic" aria-hidden="true"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"/></svg></span>
+              <span>+49 911 8931800</span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:info@niku-chemie.de">
+              <span class="ic" aria-hidden="true"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></svg></span>
+              <span>info@niku-chemie.de</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <p class="legal">
+        <strong>NiKu Produktions GmbH</strong>, Reitweg 1, 90587 Veitsbronn<br>
+        Geschäftsführer: Niklas Kupka, Amtsgericht Fürth, HRB 17230, USt-IdNr. DE322022745
+      </p>
+    </main>
+
+    <aside class="visual" aria-hidden="true">
+      <img src="../assets/img/private-label-produktauswahl.webp" alt="" width="967" height="1000">
+    </aside>
+  </div>
+</body>
+</html>
