@@ -79,3 +79,5 @@ SEO:
 - 301-Weiterleitungen der alten Unterseiten (Liste in docs/301-weiterleitungen.md) über Rank Math > Weiterleitungen statt .htaccess eingerichtet, alle 7 mit und ohne Schrägstrich geprüft (08.12.2026).
 - Noch nicht gemacht: Zusatzdomains (beim Domain-Anbieter, Schritt 4).
 
+
+Datenschutzerklärung (08.12.2026): Text von eRecht24 (vom Kunden geliefert) eingebaut, im Prototyp datenschutz/index.html und auf Seite 428. Weggelassen, weil auf der Website nicht im Einsatz: Abschnitt "Analyse-Tools und Tools von Drittanbietern" und Abschnitt "CCM19" (kein Cookie-Banner, keine Analyse, für Besucher werden keine Cookies gesetzt, außer der eigenen Domain wird nichts geladen; geprüft am 08.12.2026). Gedankenstriche durch Kommas bzw. Punkt ersetzt, fehlender Punkt nach "(nachfolgend Alfahosting)" ergänzt, Alfahosting-Link ohne neues Fenster. Wenn später Analyse, Karten, Videos oder ein Cookie-Banner dazukommen, die Erklärung bei eRecht24 neu erzeugen. Neue CSS-Regeln für .legal h3, h4, ul in assets/css/site.css.
