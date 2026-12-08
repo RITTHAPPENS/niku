@@ -1,0 +1,82 @@
+/* NiKu Chemie: CCM19-Cookie-Banner an die Website angepasst.
+   Wird in WordPress an das Kit-CSS angehängt (nicht im Prototyp verwendet).
+   Präfix "html:root body" sorgt dafür, dass diese Regeln das CCM19-Theme schlagen. */
+
+/* Cookie-Symbol unten links aus: Aufruf über "Cookie-Einstellungen" im Footer */
+html:root body .ccm-settings-summoner { display: none !important; }
+
+/* Schrift und Grundfarben */
+html:root body .ccm-root,
+html:root body .ccm-root .ccm-modal-inner { font-family: "Archivo", system-ui, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+html:root body .ccm-root a { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
+html:root body .ccm-root a:hover { color: var(--orange-ink); }
+html:root body .ccm-root :focus-visible { outline: 2px solid var(--orange-ink); outline-offset: 3px; border-radius: 6px; }
+
+/* Banner als Karte unten links statt Balken über die ganze Breite */
+html:root body .ccm-root .ccm-widget .ccm-modal-inner {
+  top: auto; right: auto; bottom: 24px; left: 24px; transform: none;
+  width: min(560px, calc(100% - 48px)); max-width: none; height: auto; max-height: calc(100% - 48px);
+  padding: 28px 28px 20px; background: var(--white); border: 1px solid var(--glanz-2); border-radius: var(--r);
+  box-shadow: 0 24px 60px -20px rgb(46 49 51 / 0.35), 0 2px 8px rgb(46 49 51 / 0.08);
+  overflow: auto;
+}
+html:root body .ccm-root .ccm-widget .ccm-modal--header { position: absolute; top: 14px; right: 14px; left: auto; display: flex; align-items: center; gap: 4px; width: auto; height: auto; margin: 0; padding: 0; background: none; z-index: 2; }
+html:root body .ccm-root .ccm-widget .ccm-modal--body { display: flex; flex-direction: column; flex: none; height: auto; max-height: none; padding: 0; margin: 0; overflow: visible; }
+html:root body .ccm-root .ccm-widget .ccm-widget--text,
+html:root body .ccm-root .ccm-widget .ccm-inner-overflow { flex: none; height: auto; max-height: none; padding: 0; margin: 0; overflow: visible; }
+html:root body .ccm-root .ccm-widget .ccm-widget--title { margin: 0 0 12px; padding: 0 120px 0 0; font-size: 1.375rem; line-height: 1.2; font-weight: 720; letter-spacing: -0.01em; color: var(--ink); text-align: left; }
+html:root body .ccm-root .ccm-widget .ccm-widget--introduction,
+html:root body .ccm-root .ccm-widget .ccm--p { margin: 0; padding: 0; font-size: 0.9375rem; line-height: 1.55; color: var(--ink-2); text-align: left; }
+
+/* Sprachauswahl und Schließen dezent */
+html:root body .ccm-root .ccm-widget .ccm-widget--text.cover-scrollbar::before,
+html:root body .ccm-root .ccm-widget .ccm-widget--text.cover-scrollbar::after { content: none; display: none; }
+html:root body .ccm-root .ccm-widget .ccm-modal--header .ccm-widget--language-switch,
+html:root body .ccm-root .ccm-widget .ccm-modal--header .ccm-dismiss-button { position: static; inset: auto; }
+html:root body .ccm-root .ccm-widget--language-switch { margin: 0; padding: 0; display: flex; align-items: center; gap: 4px; font-size: 0.8125rem; }
+html:root body .ccm-root .ccm-widget--language-switch img { width: 18px; height: 18px; }
+html:root body .ccm-root .ccm-widget--language-select { width: auto; margin: 0; padding: 4px 2px; font: inherit; color: var(--ink-2); background: transparent; border: 0; cursor: pointer; }
+html:root body .ccm-root .ccm-dismiss-button { width: 32px; height: 32px; margin: 0; border-radius: 999px; filter: grayscale(1) brightness(0.45); opacity: 0.8; }
+html:root body .ccm-root .ccm-dismiss-button:hover { opacity: 1; background-color: var(--glanz); }
+
+/* Buttons wie auf der Website: Pillen; Ablehnen gleichwertig zu Akzeptieren */
+html:root body .ccm-root button:is(.button, .ccm--save-settings, .ccm--small, .ccm--decline-cookies) {
+  display: inline-flex; align-items: center; justify-content: center; width: auto; min-height: 48px; height: auto; margin: 0; padding: 0 24px;
+  font: 650 1rem/1 "Archivo", sans-serif; text-transform: none; letter-spacing: 0; text-shadow: none; white-space: nowrap;
+  background: var(--ink); color: #fff; border: 1px solid transparent; border-radius: 999px; outline: 0; box-shadow: none; cursor: pointer;
+  transition: background-color 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease), transform 0.2s var(--ease);
+}
+html:root body .ccm-root button:is(.button, .ccm--save-settings, .ccm--small, .ccm--decline-cookies):hover { background: #151718; color: #fff; border-color: transparent; }
+html:root body .ccm-root button:is(.button, .ccm--save-settings, .ccm--small, .ccm--decline-cookies):active { transform: scale(0.98); }
+html:root body .ccm-root button.ccm--button-primary { background: var(--orange); color: var(--on-orange); }
+html:root body .ccm-root button.ccm--button-primary:hover { background: var(--ink); color: #fff; }
+html:root body .ccm-root button.ccm-modal--close { background: #fff; color: var(--ink); border-color: var(--ink); }
+html:root body .ccm-root button.ccm-modal--close:hover { background: var(--ink); color: #fff; }
+html:root body .ccm-root button.ccm--small { min-height: 36px; padding: 0 16px; font-size: 0.875rem; }
+html:root body .ccm-root .ccm-widget .ccm-widget--buttons { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 0 !important; padding: 0; justify-content: flex-start; }
+html:root body .ccm-root .ccm-widget .ccm-widget--buttons button { flex: 1 1 200px; }
+html:root body .ccm-root .ccm-control-panel .ccm-modal--footer button { margin: 0 !important; align-self: center; height: 48px; }
+html:root body .ccm-root .ccm-control-panel .ccm-modal--footer :has(> button) { gap: 10px; align-items: center; }
+
+/* Fußzeile des Banners: Impressum, Datenschutz, Einstellungen */
+html:root body .ccm-root .ccm-widget .ccm-modal--footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; margin: 18px 0 0; padding: 14px 0 0; border-top: 1px solid var(--glanz-2); font-size: 0.8125rem; line-height: 1.4; background: none; }
+html:root body .ccm-root .ccm-modal--footer .ccm-link-container { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; padding: 0; }
+html:root body .ccm-root .ccm-modal--footer .ccm-link-container a { margin: 0; padding: 0; color: var(--ink-2); }
+html:root body .ccm-root .ccm-modal--footer .ccm-link-container a::before,
+html:root body .ccm-root .ccm-modal--footer .ccm-link-container a::after { content: none; display: none; }
+html:root body .ccm-root .ccm-modal--footer .ccm-link-container a:hover { color: var(--orange-ink); }
+html:root body .ccm-root .ccm-powered-by,
+html:root body .ccm-root .ccm-powered-by a { margin: 0; color: #8a9296; font-size: 0.75rem; }
+
+/* Einstellungsfenster (Control Panel) im gleichen Stil */
+html:root body .ccm-root .ccm-control-panel .ccm-modal-inner { border-radius: var(--r); overflow: hidden; }
+html:root body .ccm-root .ccm-control-panel .ccm--h1,
+html:root body .ccm-root .ccm-control-panel .ccm-modal--title { font-weight: 720; color: var(--ink); }
+html:root body .ccm-root .ccm-control-panel .ccm-modal--footer { border-top: 1px solid var(--glanz-2); }
+
+@media (max-width: 640px) {
+  html:root body .ccm-root .ccm-widget .ccm-modal-inner { left: 12px; bottom: 12px; width: calc(100% - 24px); max-height: calc(100% - 24px); padding: 22px 20px 16px; }
+  html:root body .ccm-root .ccm-widget .ccm-widget--title { font-size: 1.1875rem; padding-right: 0; margin-top: 22px; }
+  html:root body .ccm-root .ccm-widget .ccm-widget--buttons button { flex: 1 1 100%; width: 100%; max-width: none !important; }
+  html:root body .ccm-root .ccm-widget .ccm-modal--footer { flex-direction: column; align-items: flex-start !important; text-align: left; }
+}
