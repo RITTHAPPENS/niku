@@ -88,49 +88,51 @@ Weitere Änderungen 08.12.2026: Karriere nennt die Bewerbungsadresse info@niku-c
 
 ## Checkliste nach Angebot AG0042 (angenommen, 2.200 € netto)
 
-Stand 08.12.2026. Vor dem Weiterarbeiten jeden Punkt auf der Live-Seite prüfen und abhaken. [x] = erledigt, [ ] = offen, [~] = teilweise.
+Stand 08.12.2026, Ist-Stand auf https://niku-chemie.de per REST/MCP und eingeloggtem Browser geprüft. [x] = erledigt, [ ] = offen, [~] = teilweise. "manuell prüfen" = von hier aus nicht prüfbar.
+
+Ist-Stand kurz: 12 Seiten veröffentlicht, alle mit Elementor (Vorlage elementor_header_footer), Startseite = Seite 269 (/startseite/ leitet per 301 auf /). Theme Hello Elementor 3.5.2. Aktive Plugins: Elementor 4.4.2, Elementor Pro 4.4.2, Rank Math SEO 1.0.284, FluentSMTP 2.5.0; inaktiv: Akismet, Hello Dolly. Kein Caching-Plugin, kein separates Formular-Plugin (Formular = Elementor Pro). Wartungsmodus aktiv (503, Retry-After 600). Permalinks "Beitragsname" (/anfrage/ usw.). Suchmaschinen-Sperre an (überall noindex). Rank-Math-Sitemap unter /sitemap_index.xml. Custom Code: CCM19 (565), JSON-LD je Seite (506 bis 515), Verhalten (268).
 
 ### Pos. 1 Screendesign
 - [x] Prototyp aller Seiten (dieses Repo), vom Kunden abgenommen
 
 ### Pos. 2 Umsetzung WordPress
-- [ ] Wartungsseite aktiv (Elementor Wartungsmodus, 503)
-- [ ] Globale Farben, Fonts (Archivo lokal), Header, Footer
-- [ ] Startseite (private label reinigungsmittel, reinigungsmittel hersteller)
-- [ ] /private-label/
-- [ ] /lohnabfuellung-lohnverpackung/
-- [ ] /produkte/ (Einstieg in die drei Linien)
-- [ ] /produkte/fahrzeugpflege-professionell/ (11 Produkte)
-- [ ] /produkte/fahrzeugpflege-handel/ (5 bis 6 Produkte plus Händleranfrage)
-- [ ] /produkte/industriereiniger/ (4 Produkte)
-- [ ] /ueber-uns/
-- [ ] /karriere/ (inkl. JobPosting-Schema)
-- [ ] /anfrage/ mit Formular und Qualifizierungsfeldern (Anfrageart, Produkt, Menge, Gebinde), Vorbelegung per ?typ=&produkt=, Mailversand testen
-- [ ] 20 Produkte je mit Bild, Kurzbeschreibung, Gebinden, Datenblatt. Bis Kundenlieferung: Handel-Bilder "Bild folgt", Buttons "Datenblatt auf Anfrage"
+- [x] Wartungsseite aktiv (Elementor Wartungsmodus, 503)
+- [x] Globale Farben, Fonts (Archivo lokal), Header, Footer (Farben/Fonts über das Kit-CSS, Header 225 und Footer 226 im Theme Builder)
+- [x] Startseite (private label reinigungsmittel, reinigungsmittel hersteller)
+- [x] /private-label/
+- [x] /lohnabfuellung-lohnverpackung/
+- [x] /produkte/ (Einstieg in die drei Linien)
+- [x] /produkte/fahrzeugpflege-professionell/ (11 Produkte)
+- [x] /produkte/fahrzeugpflege-handel/ (6 Produktkarten plus Händleranfrage)
+- [x] /produkte/industriereiniger/ (4 Produkte)
+- [x] /ueber-uns/
+- [x] /karriere/ (inkl. JobPosting-Schema)
+- [x] /anfrage/ mit Formular und Qualifizierungsfeldern (Anfrageart, Produkt, Menge, Gebinde), Vorbelegung per ?typ=&produkt=, Mailversand getestet (SMTP, Empfänger info@niku-chemie.de)
+- [~] 20 Produkte je mit Bild, Kurzbeschreibung, Gebinden, Datenblatt. Bilder, Texte, Gebinde da; Handel-Bilder zeigen "Bild folgt". OFFEN: Buttons stehen noch als "Datenblatt (PDF)" mit Hinweis "PDF folgt" (21 Stück auf den drei Kategorieseiten), müssen "Datenblatt auf Anfrage" werden
 
 ### Pos. 3 Rechtliche Grundlagen
-- [ ] Impressum über eRecht24-Generator (Projekt "NiKu Chemie") erstellen und einbinden
+- [~] Impressum: Seite /impressum/ ist online (Inhalt aus dem Prototyp), aber nicht aus dem eRecht24-Generator. manuell prüfen: in eRecht24 erzeugen und abgleichen bzw. einbinden
 - [x] Datenschutzerklärung in eRecht24 erstellt (Alfahosting, CCM19 mit AVV, Server-Logs, Kontaktformular, Anfrage per E-Mail/Telefon, Google Fonts lokal, Bewerberdaten)
-- [ ] Datenschutzerklärung auf /datenschutz/ einbinden (eRecht24-Sync oder HTML)
+- [x] Datenschutzerklärung auf /datenschutz/ einbinden (eRecht24-HTML, ohne Abschnitt Analyse-Tools)
 - [x] Cookie-Banner in eRecht24/CCM19 konfiguriert (unten, Farben NiKu, nur essenzielle WordPress-Cookies)
-- [ ] CCM19-Script im <head> aller Seiten einbinden:
+- [x] CCM19-Script im <head> aller Seiten einbinden (Custom Code 565, ganze Website; Banner gestylt, Footer-Link "Cookie-Einstellungen")
       `<script src="https://cloud.ccm19.de/app.js?apiKey=9bf6c069b80f6b3ab65a0964614ef64aa02f408c17c1fdcc&domain=6b181f11c5f96d59be09cf13" referrerpolicy="origin"></script>`
-- [ ] Prüfen, dass keine externen Dienste ohne Einwilligung laden (keine Google Fonts extern, keine Maps, kein YouTube)
-- [ ] AV-Vertrag mit Alfahosting (macht Lukas), danach Datenschutzerklärung aktualisieren
+- [x] Prüfen, dass keine externen Dienste ohne Einwilligung laden: auf allen 12 Seiten nur cloud.ccm19.de (der Banner selbst); gravatar nur bei eingeloggten Nutzern über die Admin-Leiste
+- [ ] AV-Vertrag mit Alfahosting (macht Lukas), danach Datenschutzerklärung aktualisieren. manuell prüfen
 
 ### Pos. 4 SEO Onpage
-- [ ] SEO-Plugin (Rank Math oder Yoast), Titles und Meta-Descriptions aus dem Prototyp übernehmen
-- [ ] H1/H2-Struktur wie im Prototyp (Hauptkeyword in H1, Produkt-H2 im exakten Suchbegriff)
-- [ ] Permalinks mit ue/oe/ae statt Umlauten, Struktur wie im Prototyp
-- [ ] 301-Weiterleitungen aus docs/301-weiterleitungen.md in .htaccess, alte URLs testen (löst doppelte Startseite und doppelte Produktseite auf)
-- [ ] Zusatzdomains per 301: autopflege-privatelabel.de, privatelabel-chemie.de, privatelabel-reinigungsmittel.de -> /private-label/, niku-gmbh.de, niku-chemicals.de -> /
-- [ ] Ladezeit und Mobile: Caching, Bilder WebP mit width/height, Lighthouse mobil prüfen
-- [ ] Strukturierte Daten: Organization/LocalBusiness plus Schemas aus dem Prototyp (ItemList, Product, FAQPage, BreadcrumbList, JobPosting)
-- [ ] Google Search Console verifizieren (DNS-TXT bei Alfahosting) und XML-Sitemap einreichen
-- [ ] Interne Verlinkung mit Keyword-Ankertexten zwischen Leistungs- und Kategorieseiten
+- [x] SEO-Plugin (Rank Math), Titles und Meta-Descriptions aus dem Prototyp übernommen (alle 12 Seiten geprüft)
+- [x] H1/H2-Struktur wie im Prototyp (je Seite genau eine H1, Produkt-H2 wie im Prototyp)
+- [x] Permalinks mit ue/oe/ae statt Umlauten, Struktur wie im Prototyp
+- [x] 301-Weiterleitungen aus docs/301-weiterleitungen.md: über Rank Math > Weiterleitungen statt .htaccess, alle 7 alten URLs liefern 301 aufs neue Ziel. manuell prüfen: .htaccess selbst (nicht einsehbar), ob es weitere alte URLs gibt
+- [ ] Zusatzdomains per 301: autopflege-privatelabel.de, privatelabel-chemie.de, privatelabel-reinigungsmittel.de -> /private-label/, niku-gmbh.de, niku-chemicals.de -> /. manuell prüfen (beim Domain-Anbieter einrichten, von hier nicht erreichbar)
+- [~] Ladezeit und Mobile: alle Bilder mit width/height, 15 von 28 Mediendateien WebP (Rest JPG/PNG), kein Caching-Plugin, Lighthouse mobil noch nicht gemessen
+- [x] Strukturierte Daten: Organization, Service, CollectionPage, ItemList, FAQPage, BreadcrumbList, JobPosting wie im Prototyp (JSON-LD per Custom Code, Rank-Math-Schema aus)
+- [ ] Google Search Console verifizieren (DNS-TXT bei Alfahosting) und XML-Sitemap (/sitemap_index.xml) einreichen. manuell prüfen, sinnvoll erst zum Livegang
+- [x] Interne Verlinkung mit Keyword-Ankertexten zwischen Leistungs- und Kategorieseiten (1:1 aus dem Prototyp)
 
 ### Livegang
-- [ ] Einstellungen > Lesen: "Suchmaschinen davon abhalten" aus
-- [ ] Wartungsmodus aus
-- [ ] Formular, Weiterleitungen, Cookie-Banner, mobile Ansicht final testen
+- [ ] Einstellungen > Lesen: "Suchmaschinen davon abhalten" aus (aktuell an, wie vorgesehen)
+- [ ] Wartungsmodus aus (aktuell an, wie vorgesehen)
+- [~] Formular, Weiterleitungen, Cookie-Banner, mobile Ansicht final testen (alles einzeln getestet, Abschlusstest nach dem Livegang)
 - [ ] Kunde informieren, Abschlussrechnung (zweite 50 %)
