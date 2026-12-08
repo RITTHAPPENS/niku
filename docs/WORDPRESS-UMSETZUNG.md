@@ -76,5 +76,6 @@ SEO:
 - Bekannte Abweichung: Die Wartungsseite (Vorlage 17) läuft nicht über Rank Math, ihr Title kommt aus dem WordPress-Kern: "Neue Website in Kürze – NiKu Chemie" mit Gedankenstrich. Ohne PHP-Filter (document_title_separator) nicht änderbar; entfällt mit dem Livegang, die Seite ist ohnehin noindex.
 - Abweichung: Rank Math setzt auf Unterseiten og:type "article", im Prototyp "website". Dafür gibt es keine Einstellung, für Google ohne Bedeutung.
 - Favicon: Variante A (U mit Pfeil auf Weiß) als WordPress-Website-Icon gesetzt (Mediathek ID 516). Dateien in assets/brand/favicon/.
-- Noch nicht gemacht: 301-Weiterleitungen und Zusatzdomains (Schritt 4).
+- 301-Weiterleitungen der alten Unterseiten (Liste in docs/301-weiterleitungen.md) über Rank Math > Weiterleitungen statt .htaccess eingerichtet, alle 7 mit und ohne Schrägstrich geprüft (08.12.2026).
+- Noch nicht gemacht: Zusatzdomains (beim Domain-Anbieter, Schritt 4).
 
