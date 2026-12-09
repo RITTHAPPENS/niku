@@ -77,7 +77,8 @@ SEO:
 - Abweichung: Rank Math setzt auf Unterseiten og:type "article", im Prototyp "website". Dafür gibt es keine Einstellung, für Google ohne Bedeutung.
 - Favicon: Variante A (U mit Pfeil auf Weiß) als WordPress-Website-Icon gesetzt (Mediathek ID 516). Dateien in assets/brand/favicon/.
 - 301-Weiterleitungen der alten Unterseiten (Liste in docs/301-weiterleitungen.md) über Rank Math > Weiterleitungen statt .htaccess eingerichtet, alle 7 mit und ohne Schrägstrich geprüft (08.12.2026).
-- Noch nicht gemacht: Zusatzdomains (beim Domain-Anbieter, Schritt 4).
+- 09.12.2026: Zusatzdomains vom Kunden beim Domain-Anbieter eingerichtet, alle per 301 auf https://niku-chemie.de/private-label/ (auch niku-gmbh.de und niku-chemicals.de, abweichend vom ursprünglichen Plan "auf /").
+- 09.12.2026: Elementor-Wartungsmodus ausgeschaltet (elementor_maintenance_mode_mode leer, Vorlage 17 bleibt erhalten). Alle Seiten liefern 200 für nicht eingeloggte Besucher. Suchmaschinen-Sperre bleibt bis zum Livegang an.
 
 
 Datenschutzerklärung (08.12.2026): Text von eRecht24 (vom Kunden geliefert) unverändert eingebaut, im Prototyp datenschutz/index.html und auf Seite 428 (Gedankenstriche bleiben im Rechtstext, so gewünscht). Weggelassen, weil nicht im Einsatz: Abschnitt "Analyse-Tools und Tools von Drittanbietern". Kleinigkeiten: Punkt nach "(nachfolgend Alfahosting)" ergänzt, Alfahosting-Link ohne neues Fenster, E-Mail der verantwortlichen Stelle verlinkt. Wenn Analyse, Karten oder Videos dazukommen, die Erklärung bei eRecht24 neu erzeugen. CSS für .legal h3, h4, ul in assets/css/site.css.
@@ -90,13 +91,13 @@ Weitere Änderungen 08.12.2026: Karriere nennt die Bewerbungsadresse info@niku-c
 
 Stand 08.12.2026, Ist-Stand auf https://niku-chemie.de per REST/MCP und eingeloggtem Browser geprüft. [x] = erledigt, [ ] = offen, [~] = teilweise. "manuell prüfen" = von hier aus nicht prüfbar.
 
-Ist-Stand kurz: 12 Seiten veröffentlicht, alle mit Elementor (Vorlage elementor_header_footer), Startseite = Seite 269 (/startseite/ leitet per 301 auf /). Theme Hello Elementor 3.5.2. Aktive Plugins: Elementor 4.4.2, Elementor Pro 4.4.2, Rank Math SEO 1.0.284, FluentSMTP 2.5.0; inaktiv: Akismet, Hello Dolly. Kein Caching-Plugin, kein separates Formular-Plugin (Formular = Elementor Pro). Wartungsmodus aktiv (503, Retry-After 600). Permalinks "Beitragsname" (/anfrage/ usw.). Suchmaschinen-Sperre an (überall noindex). Rank-Math-Sitemap unter /sitemap_index.xml. Custom Code: CCM19 (565), JSON-LD je Seite (506 bis 515), Verhalten (268).
+Ist-Stand kurz: 12 Seiten veröffentlicht, alle mit Elementor (Vorlage elementor_header_footer), Startseite = Seite 269 (/startseite/ leitet per 301 auf /). Theme Hello Elementor 3.5.2. Aktive Plugins: Elementor 4.4.2, Elementor Pro 4.4.2, Rank Math SEO 1.0.284, FluentSMTP 2.5.0; inaktiv: Akismet, Hello Dolly. Kein Caching-Plugin, kein separates Formular-Plugin (Formular = Elementor Pro). Wartungsmodus seit 09.12.2026 aus (Seiten öffentlich, 200). Permalinks "Beitragsname" (/anfrage/ usw.). Suchmaschinen-Sperre an (überall noindex). Rank-Math-Sitemap unter /sitemap_index.xml. Custom Code: CCM19 (565), JSON-LD je Seite (506 bis 515), Verhalten (268).
 
 ### Pos. 1 Screendesign
 - [x] Prototyp aller Seiten (dieses Repo), vom Kunden abgenommen
 
 ### Pos. 2 Umsetzung WordPress
-- [x] Wartungsseite aktiv (Elementor Wartungsmodus, 503)
+- [x] Wartungsseite aktiv (Elementor Wartungsmodus, 503), am 09.12.2026 wieder ausgeschaltet
 - [x] Globale Farben, Fonts (Archivo lokal), Header, Footer (Farben/Fonts über das Kit-CSS, Header 225 und Footer 226 im Theme Builder)
 - [x] Startseite (private label reinigungsmittel, reinigungsmittel hersteller)
 - [x] /private-label/
@@ -125,7 +126,7 @@ Ist-Stand kurz: 12 Seiten veröffentlicht, alle mit Elementor (Vorlage elementor
 - [x] H1/H2-Struktur wie im Prototyp (je Seite genau eine H1, Produkt-H2 wie im Prototyp)
 - [x] Permalinks mit ue/oe/ae statt Umlauten, Struktur wie im Prototyp
 - [x] 301-Weiterleitungen aus docs/301-weiterleitungen.md: über Rank Math > Weiterleitungen statt .htaccess, alle 7 alten URLs liefern 301 aufs neue Ziel. manuell prüfen: .htaccess selbst (nicht einsehbar), ob es weitere alte URLs gibt
-- [ ] Zusatzdomains per 301: autopflege-privatelabel.de, privatelabel-chemie.de, privatelabel-reinigungsmittel.de -> /private-label/, niku-gmbh.de, niku-chemicals.de -> /. manuell prüfen (beim Domain-Anbieter einrichten, von hier nicht erreichbar)
+- [x] Zusatzdomains per 301: alle (autopflege-privatelabel.de, privatelabel-chemie.de, privatelabel-reinigungsmittel.de, niku-gmbh.de, niku-chemicals.de) auf /private-label/, vom Kunden am 09.12.2026 eingerichtet. Von hier nicht prüfbar (Netz gesperrt), einmal im Browser testen.
 - [~] Ladezeit und Mobile: alle Bilder mit width/height, 15 von 28 Mediendateien WebP (Rest JPG/PNG), kein Caching-Plugin, Lighthouse mobil noch nicht gemessen
 - [x] Strukturierte Daten: Organization, Service, CollectionPage, ItemList, FAQPage, BreadcrumbList, JobPosting wie im Prototyp (JSON-LD per Custom Code, Rank-Math-Schema aus)
 - [ ] Google Search Console verifizieren (DNS-TXT bei Alfahosting) und XML-Sitemap (/sitemap_index.xml) einreichen. manuell prüfen, sinnvoll erst zum Livegang
@@ -133,6 +134,6 @@ Ist-Stand kurz: 12 Seiten veröffentlicht, alle mit Elementor (Vorlage elementor
 
 ### Livegang
 - [ ] Einstellungen > Lesen: "Suchmaschinen davon abhalten" aus (aktuell an, wie vorgesehen)
-- [ ] Wartungsmodus aus (aktuell an, wie vorgesehen)
+- [x] Wartungsmodus aus (09.12.2026)
 - [~] Formular, Weiterleitungen, Cookie-Banner, mobile Ansicht final testen (alles einzeln getestet, Abschlusstest nach dem Livegang)
 - [ ] Kunde informieren, Abschlussrechnung (zweite 50 %)
