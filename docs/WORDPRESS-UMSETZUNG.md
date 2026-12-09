@@ -63,13 +63,15 @@ Stand 08.12.2026. Vor dem Weiterarbeiten jeden Punkt auf der Live-Seite prüfen 
 - [ ] H1/H2-Struktur wie im Prototyp (Hauptkeyword in H1, Produkt-H2 im exakten Suchbegriff)
 - [ ] Permalinks mit ue/oe/ae statt Umlauten, Struktur wie im Prototyp
 - [ ] 301-Weiterleitungen aus docs/301-weiterleitungen.md in .htaccess, alte URLs testen (löst doppelte Startseite und doppelte Produktseite auf)
-- [ ] Zusatzdomains per 301: autopflege-privatelabel.de, privatelabel-chemie.de, privatelabel-reinigungsmittel.de -> /private-label/, niku-gmbh.de, niku-chemicals.de -> /
+- [~] Zusatzdomains per 301 (SSL per Let's Encrypt automatisch aktiv; niku-gmbh.de und niku-chemicals.de stehen in CloudPit noch auf Webseite /html statt Weiterleitung): autopflege-privatelabel.de, privatelabel-chemie.de, privatelabel-reinigungsmittel.de -> /private-label/, niku-gmbh.de, niku-chemicals.de -> /
 - [ ] Ladezeit und Mobile: Caching, Bilder WebP mit width/height, Lighthouse mobil prüfen
 - [ ] Strukturierte Daten: Organization/LocalBusiness plus Schemas aus dem Prototyp (ItemList, Product, FAQPage, BreadcrumbList, JobPosting)
-- [ ] Google Search Console verifizieren (DNS-TXT bei Alfahosting) und XML-Sitemap einreichen
+- [x] Google Search Console verifiziert und XML-Sitemap eingereicht (Lukas, 09.12.2026)
 - [ ] Interne Verlinkung mit Keyword-Ankertexten zwischen Leistungs- und Kategorieseiten
+- [ ] Besucherstatistik WP Statistics einrichten (laut Projektvertrag Anhang 1 A), IP-Anonymisierung an, danach Datenschutzerklärung bei eRecht24 um WP Statistics ergänzen
 
 ### Livegang
+- [ ] Kunde hat WordPress-Zugang Admin_NiKu26 (Anleitung als PDF übergeben)
 - [ ] Einstellungen > Lesen: "Suchmaschinen davon abhalten" aus
 - [ ] Wartungsmodus aus
 - [ ] Formular, Weiterleitungen, Cookie-Banner, mobile Ansicht final testen
