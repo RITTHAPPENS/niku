@@ -79,6 +79,7 @@ SEO:
 - 301-Weiterleitungen der alten Unterseiten (Liste in docs/301-weiterleitungen.md) über Rank Math > Weiterleitungen statt .htaccess eingerichtet, alle 7 mit und ohne Schrägstrich geprüft (08.12.2026).
 - 09.12.2026: Zusatzdomains vom Kunden beim Domain-Anbieter eingerichtet, alle per 301 auf https://niku-chemie.de/private-label/ (auch niku-gmbh.de und niku-chemicals.de, abweichend vom ursprünglichen Plan "auf /").
 - 09.12.2026: Elementor-Wartungsmodus ausgeschaltet (elementor_maintenance_mode_mode leer, Vorlage 17 bleibt erhalten). Alle Seiten liefern 200 für nicht eingeloggte Besucher. Suchmaschinen-Sperre bleibt bis zum Livegang an.
+- 09.12.2026: Suchmaschinen-Sperre vom Kunden ausgeschaltet. Geprüft: alle 10 Inhaltsseiten "index, follow" mit Canonical, Impressum und Datenschutz "noindex, follow", robots.txt mit Sitemap, Sitemap mit 10 URLs, http und www leiten per 301 auf https://niku-chemie.de/. Untertitel (Einstellungen > Allgemein) gesetzt: "Private Label Reinigungsmittel und Lohnabfüllung aus Deutschland". Startseite hat jetzt ein OG-Bild (felgen-detailing.jpg, im Prototyp fehlte eins).
 
 
 Datenschutzerklärung (08.12.2026): Text von eRecht24 (vom Kunden geliefert) unverändert eingebaut, im Prototyp datenschutz/index.html und auf Seite 428 (Gedankenstriche bleiben im Rechtstext, so gewünscht). Weggelassen, weil nicht im Einsatz: Abschnitt "Analyse-Tools und Tools von Drittanbietern". Kleinigkeiten: Punkt nach "(nachfolgend Alfahosting)" ergänzt, Alfahosting-Link ohne neues Fenster, E-Mail der verantwortlichen Stelle verlinkt. Wenn Analyse, Karten oder Videos dazukommen, die Erklärung bei eRecht24 neu erzeugen. CSS für .legal h3, h4, ul in assets/css/site.css.
@@ -91,7 +92,7 @@ Weitere Änderungen 08.12.2026: Karriere nennt die Bewerbungsadresse info@niku-c
 
 Stand 08.12.2026, Ist-Stand auf https://niku-chemie.de per REST/MCP und eingeloggtem Browser geprüft. [x] = erledigt, [ ] = offen, [~] = teilweise. "manuell prüfen" = von hier aus nicht prüfbar.
 
-Ist-Stand kurz: 12 Seiten veröffentlicht, alle mit Elementor (Vorlage elementor_header_footer), Startseite = Seite 269 (/startseite/ leitet per 301 auf /). Theme Hello Elementor 3.5.2. Aktive Plugins: Elementor 4.4.2, Elementor Pro 4.4.2, Rank Math SEO 1.0.284, FluentSMTP 2.5.0; inaktiv: Akismet, Hello Dolly. Kein Caching-Plugin, kein separates Formular-Plugin (Formular = Elementor Pro). Wartungsmodus seit 09.12.2026 aus (Seiten öffentlich, 200). Permalinks "Beitragsname" (/anfrage/ usw.). Suchmaschinen-Sperre an (überall noindex). Rank-Math-Sitemap unter /sitemap_index.xml. Custom Code: CCM19 (565), JSON-LD je Seite (506 bis 515), Verhalten (268).
+Ist-Stand kurz: 12 Seiten veröffentlicht, alle mit Elementor (Vorlage elementor_header_footer), Startseite = Seite 269 (/startseite/ leitet per 301 auf /). Theme Hello Elementor 3.5.2. Aktive Plugins: Elementor 4.4.2, Elementor Pro 4.4.2, Rank Math SEO 1.0.284, FluentSMTP 2.5.0; inaktiv: Akismet, Hello Dolly. Kein Caching-Plugin, kein separates Formular-Plugin (Formular = Elementor Pro). Wartungsmodus seit 09.12.2026 aus (Seiten öffentlich, 200). Permalinks "Beitragsname" (/anfrage/ usw.). Suchmaschinen-Sperre seit 09.12.2026 aus (Inhaltsseiten index, Impressum und Datenschutz noindex). Rank-Math-Sitemap unter /sitemap_index.xml. Custom Code: CCM19 (565), JSON-LD je Seite (506 bis 515), Verhalten (268).
 
 ### Pos. 1 Screendesign
 - [x] Prototyp aller Seiten (dieses Repo), vom Kunden abgenommen
@@ -133,7 +134,7 @@ Ist-Stand kurz: 12 Seiten veröffentlicht, alle mit Elementor (Vorlage elementor
 - [x] Interne Verlinkung mit Keyword-Ankertexten zwischen Leistungs- und Kategorieseiten (1:1 aus dem Prototyp)
 
 ### Livegang
-- [ ] Einstellungen > Lesen: "Suchmaschinen davon abhalten" aus (aktuell an, wie vorgesehen)
+- [x] Einstellungen > Lesen: "Suchmaschinen davon abhalten" aus (09.12.2026)
 - [x] Wartungsmodus aus (09.12.2026)
 - [~] Formular, Weiterleitungen, Cookie-Banner, mobile Ansicht final testen (alles einzeln getestet, Abschlusstest nach dem Livegang)
 - [ ] Kunde informieren, Abschlussrechnung (zweite 50 %)
